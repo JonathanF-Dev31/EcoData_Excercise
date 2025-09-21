@@ -8,7 +8,7 @@ This project demonstrates **parallel and sequential data processing in Python** 
 
 ### 1. Clone the Repository
 ```bash
-git clone <repo-url>
+git clone <https://github.com/user/EcoData_Excercise.git>
 cd ECODATA_EXCERSICE
 ```
 
